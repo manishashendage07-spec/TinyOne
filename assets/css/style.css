@@ -1,0 +1,207 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+}
+
+body{
+	  font-family: "PT Sans", sans-serif;
+}
+
+.heroSection{
+	background-color: #fcdb00;
+	padding: 60px 0 105px;
+}
+
+.heroSection .navbar ul li{
+	display: inline-block;
+}
+
+.heroSection .inspiration{
+	margin-top :75px;
+}
+
+.heroSection .inspiration .pri-heading{
+	font-size: 32px;
+	font-weight: bold;
+	color: #010101;
+	margin-bottom: 26px;
+}
+
+.heroSection .inspiration .sec-heading{
+	font-size:20px;
+	font-weight: 400;
+	color: #313841;
+	margin-bottom: 26px;
+}
+
+.heroSection .inspiration .para{
+	font-size: 16px;
+	font-weight: 400;
+	color: #555;
+	margin-bottom: 35px;
+}
+
+.heroSection .s-icons li{
+	display: inline-block;
+	margin-right: 35px;
+}
+
+.heroSection .s-icons li a{
+	color: #010101;
+	font-size: 42px;
+}
+
+.heroSection .s-icons li a i{
+	transition: all 0.7s linear;
+}
+
+.heroSection .s-icons li a i:hover{
+	transform: scale(1.2);
+	transform: rotateY(180deg);
+}
+
+.navbar ul li{
+	margin-left: 50px;
+}
+
+.navbar ul li a{
+	text-transform: capitalize;
+	color: #010101;
+	font-weight: bold;
+	font-size: 22px;
+	padding: 10px;
+}
+
+.navbar ul li .active{
+	font-weight: 200;
+}
+
+.heroSection .hero-img{
+	margin-left: 37%;
+}
+
+.heroSection .header{
+	margin-bottom: 60px;
+}
+
+/* .......................................................heroSection-end..................................................... */
+
+.featureSection{
+	padding: 120px 0 75px;
+}
+
+.featureSection .t-features{
+	margin-bottom: 65px;
+}
+
+.featureSection .t-features h2{
+	margin-bottom: 25px;
+}
+
+.featureSection .t-features h3{
+	font-size: 20px;
+	font-weight: 400;
+	color: #454b53;
+	font-family: "Open Sans", sans-serif;
+}
+
+.featureSection .thumnail{
+	margin-bottom: 90px;
+}
+
+.featureSection .thumnail i{
+	font-size: 50px;
+	font-weight: 400;
+	color: #010101;
+}
+
+.featureSection .thumnailInfo .sub-heading{
+	font-size: 22px;
+	font-weight: 400;
+	color: #010101;
+	text-transform: capitalize;
+	margin-bottom: 15px;
+}
+
+.featureSection .thumnailInfo p{
+	font-size: 16px;
+	font-weight: 400;
+	color: #898989;
+}
+
+/* .......................................................featureSection-end..................................................... */
+
+.contactSection{
+	background-color: #010101;
+	padding: 95px 0 135px;
+}
+
+.contactSection .contact h2{
+	font-weight: 400;
+	color: #fcdb00;
+	margin-bottom: 25px;
+}
+
+.contactSection .contact h3{
+	font-size: 20px;
+	font-weight: 400;
+	color: #898989;
+	font-family: "Open Sans", sans-serif;
+	margin-bottom: 40px;
+}
+
+.contactSection .contact .contact-email{
+	padding-left: 25px;
+	width: calc(100% - 160px);
+	height: 50px;
+	outline: none;
+	border-radius: 5px;
+	margin-right: 20px;
+}
+
+.contactSection .form-group{
+	margin-bottom: 80px;
+}
+
+.contactSection .contact-email::placeholder{
+	color: #898989;
+	font-size: 16px;
+}
+
+.contactSection .contact .submit-btn{
+	height: 50px;
+	width: 125px;
+	background-color: #fcdb00;
+	color: #010101;
+	font-size: 16px;
+	font-weight: bold;
+	border-radius: 5px;
+	text-transform: uppercase;
+	cursor: pointer;
+}
+
+.contact .footer-icons{
+	margin-bottom: 130px;
+}
+
+.contact .footer-icons li{
+	display: inline-block;
+}
+
+.contact .footer-icons li a{
+	color: #fcdb00;
+	font-size: 42px;
+	margin-right: 30px;
+}
+
+.contactSection .footer-list a{
+	color: #fff;
+	text-transform: capitalize;
+	font-size: 16px;
+	font-weight: 400;
+}
+
+.contactSection address{
+	font-style: normal;
+}
